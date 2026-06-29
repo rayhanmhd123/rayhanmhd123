@@ -14,7 +14,3 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-
-## GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=rayhanmhd123&include_all_commits=true&count_private=true&show_icons=true&theme=radical)<br/>
-![](https://github-profile-trophy.vercel.app/?username=rayhanmhd123&theme=radical&include_all_commits=true&count_private=true)
